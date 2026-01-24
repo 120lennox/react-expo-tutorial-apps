@@ -2,6 +2,7 @@ import { StyleSheet, View } from 'react-native';
 import ImageViewer from '@/components/ImageViewer'; 
 import Button from '@/components/Button';
 
+
 const PlaceholderImage = require('@/assets/images/background-image.png');
 
 export default function Index() {
